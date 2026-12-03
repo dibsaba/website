@@ -3,57 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Dibs ABA: Expert insurance denial management, agency consulting, and clinical supervision.">
+    <meta name="description" content="Dibs ABA Family & Crisis Support: Assent-based, naturalistic ABA guidance for severe behaviors, IEEs, and parent coaching.">
     <meta property="og:type" content="website">
-	<meta property="og:title" content="Dibs ABA | Clinical Consulting & Revenue Recovery">
-	<meta property="og:description" content="Expert insurance denial management, agency consulting, and clinical supervision. Scale safely with Dibs ABA.">
-	<meta property="og:url" content="https://dibsaba.github.io/website/">
-	<meta property="og:image" content="https://dibsaba.github.io/website/social-preview.png">
-	
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:title" content="Dibs ABA | Clinical Consulting">
-	<meta name="twitter:description" content="Expert insurance denial management and agency consulting.">
-	<meta name="twitter:image" content="https://dibsaba.github.io/website/social-preview.png">
-    <title>Dibs ABA | Clinical Consulting</title>
-    
-    <!-- 1. Load Master Design File (Colors/Fonts) -->
+    <meta property="og:title" content="Dibs ABA | Crisis & Family Support">
+    <meta property="og:description" content="Compassionate, assent-based guidance for families navigating complex behaviors and educational systems.">
+    <meta property="og:url" content="https://takedibsonlife.com/family.html">
+    <meta property="og:image" content="https://takedibsonlife.com/social-preview.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dibs ABA | Crisis & Family Support">
+    <meta name="twitter:description" content="Compassionate, assent-based ABA support for families.">
+    <meta name="twitter:image" content="https://takedibsonlife.com/social-preview.png">
+    <title>Dibs ABA | Crisis &amp; Family Support</title>
+
     <link rel="stylesheet" href="theme.css">
-    
-    <!-- 2. Load Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- 3. Load Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- 4. Load Bridge Script (Connects Theme.css to Tailwind) -->
     <script src="tailwind-setup.js"></script>
 
-    <!-- Fade-in animation -->
     <style>
         body.opacity-0 { opacity: 0; }
         body.opacity-100 { opacity: 1; transition: opacity 0.4s ease-in; }
     </style>
 </head>
-<body class="font-sans text-stone-600 bg-brand-cream antialiased flex flex-col min-h-screen">
+<body class="font-sans text-stone-600 bg-brand-cream antialiased flex flex-col min-h-screen opacity-0" onload="document.body.classList.remove('opacity-0'); document.body.classList.add('opacity-100');">
 
-    <!-- Navbar Placeholder -->
-	<nav id="navbar-placeholder" class="bg-white/90 backdrop-blur-md sticky top-0 w-full z-50 border-b border-stone-200 shadow-sm transition-all duration-300">
-    	<!-- Content will be loaded by JS -->
-    </nav>
+    <nav id="navbar-placeholder" class="bg-white/90 backdrop-blur-md sticky top-0 w-full z-50 border-b border-stone-200 shadow-sm transition-all duration-300"></nav>
 
     <!-- Header -->
     <header class="bg-brand-primary py-20 relative overflow-hidden">
         <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#2dd4bf 1px, transparent 1px); background-size: 32px 32px;"></div>
         <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
-            <div class="inline-block bg-teal-500/10 border border-teal-500/20 text-teal-400 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide mb-6 uppercase">Family Advocacy</div>
-            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 font-serif">Crisis & Family Support</h1>
-            <p class="text-xl text-stone-300 max-w-2xl mx-auto">Expert guidance for families navigating complex behaviors and educational systems.</p>
+            <div class="inline-block bg-teal-500/10 border border-teal-500/20 text-teal-400 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide mb-6 uppercase">Family Advocacy &amp; Support</div>
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 font-serif">Crisis &amp; Family Support</h1>
+            <p class="text-xl text-stone-300 max-w-2xl mx-auto">Compassionate, assent-based guidance for families navigating complex behaviors and educational systems.</p>
         </div>
     </header>
 
     <div class="max-w-5xl mx-auto px-4 py-20">
-        <div class="grid md:grid-cols-2 gap-12">
-            <!-- Severe Behavior -->
+        <!-- Core Family Services -->
+        <div class="grid md:grid-cols-2 gap-12 mb-20">
             <div class="bg-white p-10 rounded-3xl shadow-lg border border-stone-100 hover:shadow-xl transition duration-300">
                 <div class="w-16 h-16 bg-rose-50 rounded-2xl flex items-center justify-center text-rose-500 text-3xl mb-8">
                     <i class="fa-solid fa-shield-heart"></i>
@@ -64,12 +53,11 @@
                 </p>
                 <ul class="space-y-4">
                     <li class="flex items-center text-sm font-bold text-stone-700"><i class="fa-solid fa-check text-brand-accent mr-3"></i> Functional Behavior Assessment (FBA)</li>
-                    <li class="flex items-center text-sm font-bold text-stone-700"><i class="fa-solid fa-check text-brand-accent mr-3"></i> Safety Care & De-Escalation</li>
-                    <li class="flex items-center text-sm font-bold text-stone-700"><i class="fa-solid fa-check text-brand-accent mr-3"></i> Collaboration with all Providers</li>
+                    <li class="flex items-center text-sm font-bold text-stone-700"><i class="fa-solid fa-check text-brand-accent mr-3"></i> Safety Care &amp; De-Escalation</li>
+                    <li class="flex items-center text-sm font-bold text-stone-700"><i class="fa-solid fa-check text-brand-accent mr-3"></i> Collaboration with All Providers</li>
                 </ul>
             </div>
 
-            <!-- IEE -->
             <div class="bg-white p-10 rounded-3xl shadow-lg border border-stone-100 hover:shadow-xl transition duration-300">
                 <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-500 text-3xl mb-8">
                     <i class="fa-solid fa-scale-balanced"></i>
@@ -81,8 +69,69 @@
             </div>
         </div>
 
+        <!-- Our Approach (From Original Why DIBS) -->
+        <div class="bg-white rounded-[2.5rem] p-10 md:p-14 border border-stone-200 shadow-sm mb-16">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <div class="inline-block px-3 py-1 mb-3 text-xs font-bold tracking-wider text-brand-accent uppercase bg-brand-cream rounded-full">Our Approach</div>
+                <h2 class="text-3xl font-bold text-brand-primary mb-4 font-serif">Therapy That Fits Real Life</h2>
+                <p class="text-stone-500 leading-relaxed">
+                    Being a kid means running, jumping, exploring, and being unapologetically yourself. Therapy should support that—never get in the way of it.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-brand-cream text-brand-accent flex items-center justify-center shrink-0 text-lg">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-primary mb-1.5 font-serif text-lg">Naturalistic, Hands-On Learning</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            Instead of dry worksheets at a table, we use real life as our classroom—mixing finger paints to learn colors, cooking to explore measurements, or blowing dandelions to practice deep breaths.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-brand-cream text-brand-accent flex items-center justify-center shrink-0 text-lg">
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-primary mb-1.5 font-serif text-lg">Meeting Kids Where They Are</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            We collaborate with teachers, coaches, and community hosts—even giving a friendly cashier a heads-up so your child has time and space to use their talking device without feeling rushed.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-brand-cream text-brand-accent flex items-center justify-center shrink-0 text-lg">
+                        <i class="fa-solid fa-heart-circle-check"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-primary mb-1.5 font-serif text-lg">100% Assent &amp; Consent</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            We celebrate strengths, respect sensory needs, and never force compliance. We motivate and build partnerships rooted in trust, dignity, and genuine autonomy.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-4">
+                    <div class="w-11 h-11 rounded-xl bg-brand-cream text-brand-accent flex items-center justify-center shrink-0 text-lg">
+                        <i class="fa-solid fa-face-smile-beam"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-brand-primary mb-1.5 font-serif text-lg">Embracing the Messy Journey</h3>
+                        <p class="text-stone-500 text-sm leading-relaxed">
+                            Real engagement includes play, movement, creativity, and big emotions. We meet families with laughter, practical support, and zero judgment—and we always clean up before we leave.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
         <!-- Parent Training -->
-        <div class="mt-16 bg-brand-primary text-white rounded-[2.5rem] p-10 md:p-16 flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
+        <div class="bg-brand-primary text-white rounded-[2.5rem] p-10 md:p-16 flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
             <div class="md:w-2/3 relative z-10">
                 <h3 class="text-3xl font-bold mb-4 font-serif">Advanced Parent Training</h3>
                 <p class="text-stone-300 leading-relaxed text-lg">
@@ -94,10 +143,16 @@
             </div>
         </div>
     </div>
-    
-    <footer class="bg-brand-primaryDark text-stone-500 py-12 border-t border-stone-800 text-center text-sm">&copy; 2026 Dibs ABA. All rights reserved.</footer>
-    
-    <!-- Load Navbar Script -->
+
+    <footer class="bg-brand-primaryDark text-stone-500 py-12 border-t border-stone-800 text-center text-sm">
+        <div class="flex flex-col items-center gap-4">
+            <a href="index.html" class="hover:opacity-90 transition">
+                <img src="logo.png" alt="Dibs ABA" class="h-12 w-auto object-contain">
+            </a>
+            <p>&copy; 2026 Dibs ABA. All rights reserved.</p>
+        </div>
+    </footer>
+
     <script src="navbar.js"></script>
 </body>
 </html>

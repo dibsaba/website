@@ -5,10 +5,13 @@ document.addEventListener("DOMContentLoaded", function() {
     const navbarHTML = `
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex justify-between h-24 items-center">
-            <!-- Logo -->
+            <!-- Logo with Josh's custom human-infinity ribbon -->
             <div class="flex items-center">
-                <a href="index.html" class="text-3xl font-extrabold text-brand-primary tracking-tight hover:opacity-80 transition group">
-                    Dibs<span class="text-brand-accent group-hover:text-brand-accentDark transition-colors">ABA</span>
+                <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition group">
+                    <img src="logo.png" alt="Dibs ABA Logo" class="h-11 w-auto object-contain shrink-0" onerror="this.onerror=null; this.outerHTML='<div class=text-2xl>♾️</div>'">
+                    <span class="text-3xl font-extrabold text-brand-primary tracking-tight">
+                        Dibs<span class="text-brand-accent group-hover:text-brand-accentDark transition-colors">ABA</span>
+                    </span>
                 </a>
             </div>
             
