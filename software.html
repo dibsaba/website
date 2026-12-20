@@ -195,7 +195,7 @@
                     </div>
                     <h3 class="text-lg font-bold text-brand-primary mb-2 font-serif">Daily AI Note Auditing</h3>
                     <p class="text-stone-500 text-sm leading-relaxed">
-                        Reviews session notes against payer and clinical standards, flags deficiencies, returns failed notes for correction, and helps teams clear documentation backlogs before billing.
+                        Reviews session notes against payer and clinical standards, flags deficiencies, optionally returns failed notes for correction (or runs in read-only advisory mode), and helps teams clear documentation backlogs before billing.
                     </p>
                 </div>
 
@@ -205,7 +205,7 @@
                     </div>
                     <h3 class="text-lg font-bold text-brand-primary mb-2 font-serif">Authorization Pacing</h3>
                     <p class="text-stone-500 text-sm leading-relaxed">
-                        Tracks burn rates by CPT code and modifier (e.g., 97155 vs. 97155-HN), flags reduced renewals, and scopes views automatically for leadership and BCBAs/BCaBAs.
+                        Tracks burn rates by CPT code and modifier (e.g., 97155 vs. 97155-HN), flags under-utilization and over-utilization in real time, and scopes views automatically for leadership and BCBAs/BCaBAs.
                     </p>
                 </div>
 
@@ -232,7 +232,7 @@
                         <div class="text-xs font-bold uppercase tracking-wider text-stone-400 mb-2">Tier 1</div>
                         <h4 class="text-xl font-bold text-brand-primary mb-2 font-serif">Compliance &amp; Operations Essentials</h4>
                         <p class="text-stone-500 text-sm leading-relaxed flex-grow">
-                            Eliminates manual spreadsheet tracking for RBT &amp; client supervision ratios, 30/60-day expirations, overtime limits, and unreviewed locked notes.
+                            Eliminates manual spreadsheet tracking for RBT &amp; client supervision ratios, 30/60-day expirations, overtime limits, and group supervision caps.
                         </p>
                     </div>
 
@@ -251,6 +251,13 @@
                             Everything in Tiers 1 &amp; 2 plus monthly Service Plan Audits (Director Overview &amp; individual analyst Word reports) and Clinical Progress Audits.
                         </p>
                     </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 border border-stone-200 mb-10 text-center">
+                    <div class="text-xs font-bold uppercase tracking-wider text-brand-accentDark mb-2">HIPAA &amp; Data Minimization</div>
+                    <p class="text-stone-500 text-sm leading-relaxed max-w-2xl mx-auto">
+                        Clinical data is processed in memory with pre-LLM PII redaction over BAA-covered Vertex AI (US endpoint), strict zero-PHI boundaries on non-BAA email, and a minimized AES-256-GCM encrypted operational ledger with automated retention pruning.
+                    </p>
                 </div>
 
                 <div class="text-center">
